@@ -1,2 +1,3 @@
 # Ludo
-Developing Ludo in Java
+
+This project is a Java-based implementation of the classic board game Ludo, built using Swing for the graphical interface. The game supports four players — Red, Green, Yellow, and Blue — with each player controlling four pawns. The layout of the board, movement paths, and pawn logic have all been carefully designed to follow traditional Ludo rules. Players take turns by pressing the 'Enter key' to roll the dice and clicking on a pawn to move it based on the dice outcome. Pawns can only enter the game on a dice roll of 6 and can capture opponent pawns if they land on the same spot — unless it's a safe zone. The game visually tracks the turns, dice values, and win condition, automatically declaring a winner when all four pawns reach the home position. It's a fun way to relive the nostalgic game of Ludo right from your desktop. To run the game, simply compile and run the GameScreen class.
